@@ -313,6 +313,15 @@ footer{
   text-transform:uppercase;
 }
 
+/* ── SITE NAV ── */
+.site-nav{position:sticky;top:0;z-index:100;background:rgba(250,248,244,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--beige)}
+.site-nav-inner{max-width:960px;margin:0 auto;padding:0 2rem;height:52px;display:flex;align-items:center;justify-content:space-between}
+.site-nav-brand{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--gold);letter-spacing:.02em;text-decoration:none}
+.site-nav-links{display:flex;gap:2.5rem}
+.site-nav-link{text-decoration:none;font-family:'Jost',sans-serif;font-weight:300;font-size:.62rem;letter-spacing:.4em;text-transform:uppercase;color:var(--soft);transition:color .2s;padding-bottom:1px}
+.site-nav-link:hover{color:var(--gold)}
+.site-nav-link.active{color:#1C1917;border-bottom:1px solid var(--gold)}
+
 /* ── ANIMATIONS ── */
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
@@ -328,6 +337,16 @@ footer{
 </style>
 </head>
 <body>
+
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a class="site-nav-brand" href="index.html">Егор &amp; Алиса</a>
+    <div class="site-nav-links">
+      <a class="site-nav-link" href="concept.html">Концепция</a>
+      <a class="site-nav-link active" href="index.html">Тайминг свадьбы</a>
+    </div>
+  </div>
+</nav>
 
 <!-- HERO -->
 <section class="hero">

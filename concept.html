@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Егор & Алиса · КП · Grand Premier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#FAF8F4;
+  --warm:#F5F2EC;
+  --beige:#EDE8DE;
+  --sand:#D9D0BC;
+  --gold:#B8965A;
+  --gold-light:#D4B07A;
+  --dark:#120E0B;
+  --dark2:#1C1917;
+  --mid:#5C5247;
+  --soft:#9C8F7E;
+  --blush:#F0E8E0;
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--cream);
+  color:var(--dark2);
+  font-family:'Jost',sans-serif;
+  font-weight:300;
+  overflow-x:hidden;
+}
+
+/* ── UTILS ── */
+.fade-in{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.visible{opacity:1;transform:none}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:5rem 2rem 4rem;
+  overflow:hidden;
+  background:#0C0806;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background-image:url('28FC4BFD-1A86-46F3-A3A2-2032EAC0D5A6.png');
+  background-size:cover;background-position:center 30%;opacity:.45;
+}
+.hero-vignette{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 100% 50% at 50% 100%,rgba(12,8,6,.9) 0%,transparent 60%),
+    radial-gradient(ellipse 100% 40% at 50% 0%,rgba(12,8,6,.6) 0%,transparent 50%);
+}
+.hero-gp{
+  position:relative;font-family:'Jost',sans-serif;font-weight:400;
+  font-size:.65rem;letter-spacing:.55em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:2.5rem;
+  opacity:0;animation:fadeUp .7s ease forwards .2s;
+}
+.hero-monogram{
+  position:relative;width:110px;height:110px;margin:0 auto 2.5rem;
+  opacity:0;animation:fadeIn .9s ease forwards .4s;
+}
+.hero-monogram img{width:100%;height:100%;object-fit:contain;mix-blend-mode:screen;filter:brightness(.95)}
+.hero-names{
+  position:relative;font-family:'Cormorant Garamond',serif;font-weight:300;
+  font-size:clamp(4.5rem,13vw,10rem);line-height:.9;
+  color:#F5F0E8;letter-spacing:-.01em;
+  opacity:0;animation:fadeUp .9s ease forwards .55s;
+}
+.hero-names em{font-style:italic;color:var(--gold-light)}
+.hero-amp{font-style:italic;color:var(--sand);font-size:clamp(3rem,8vw,6.5rem);display:block;line-height:1.05}
+.hero-meta{
+  position:relative;margin-top:2.5rem;display:flex;flex-direction:column;gap:.7rem;
+  opacity:0;animation:fadeUp .8s ease forwards .9s;
+}
+.hero-date{font-size:.72rem;letter-spacing:.5em;text-transform:uppercase;color:var(--sand)}
+.hero-venue{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:300;font-style:italic;color:var(--gold);letter-spacing:.05em}
+.hero-divider{position:relative;width:1px;height:55px;background:linear-gradient(to bottom,transparent,var(--gold),transparent);margin:2.5rem auto 0;opacity:0;animation:fadeIn .8s ease forwards 1.1s}
+.hero-scroll{position:relative;display:block;margin-top:.8rem;font-size:.65rem;letter-spacing:.4em;text-transform:uppercase;color:var(--soft);cursor:pointer;opacity:0;animation:fadeIn .8s ease forwards 1.3s;text-decoration:none}
+.hero-scroll:hover{color:var(--gold)}
+
+/* ── BRIEF ── */
+.brief{background:var(--warm);padding:4rem 2rem}
+.brief-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.brief-item{padding:2rem 1.5rem;text-align:center;border-right:1px solid var(--beige)}
+.brief-item:last-child{border-right:none}
+.brief-label{font-size:.6rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.8rem;font-family:'Jost',sans-serif;font-weight:400}
+.brief-value{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;color:var(--dark2);line-height:1.25}
+
+/* ── SECTION HEAD ── */
+.s-head{text-align:center;padding:5rem 2rem 3rem}
+.s-label{display:inline-block;font-size:.65rem;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;font-family:'Jost',sans-serif;font-weight:400}
+.s-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2.2rem,5vw,3.8rem);color:var(--dark2);letter-spacing:.02em;line-height:1.1}
+.s-title em{font-style:italic;color:var(--gold)}
+.s-title-inv{color:#F0EBE2}
+.s-title-inv em{color:var(--gold-light)}
+.s-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;color:var(--soft);margin-top:.7rem}
+.s-rule{display:flex;align-items:center;gap:1rem;max-width:280px;margin:1.5rem auto 0}
+.s-rule::before,.s-rule::after{content:'';flex:1;height:1px;background:var(--sand)}
+.s-rule span{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:1.1rem}
+.s-rule-inv::before,.s-rule-inv::after{background:rgba(184,150,90,.3)}
+.s-label-inv{color:var(--gold)}
+
+/* ── КОНЦЕПЦИЯ ── */
+.concept{background:var(--cream)}
+.concept-body{max-width:820px;margin:0 auto;padding:0 2rem 2rem;text-align:center}
+.concept-text{font-size:.92rem;line-height:1.85;color:var(--mid);max-width:620px;margin:0 auto 1.5rem}
+.concept-pillars{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  max-width:820px;margin:0 auto 3.5rem;border:1px solid var(--beige);
+}
+.pillar{padding:1.5rem 1.2rem;border-right:1px solid var(--beige);text-align:center}
+.pillar:last-child{border-right:none}
+.pillar-title{font-size:.62rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;font-family:'Jost',sans-serif;font-weight:400}
+.pillar-text{font-size:.78rem;line-height:1.6;color:var(--mid)}
+.palette{display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap;margin-bottom:4rem}
+.swatch{display:flex;flex-direction:column;align-items:center;gap:.5rem}
+.swatch-circle{width:52px;height:52px;border-radius:50%;border:1px solid var(--beige)}
+.swatch-name{font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;color:var(--soft);font-family:'Jost',sans-serif}
+.swatch-role{font-size:.62rem;color:var(--soft);text-align:center;max-width:80px;line-height:1.4;font-family:'Jost',sans-serif}
+
+/* ── VENUE (dark) ── */
+.venue{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.venue-bg{position:absolute;inset:0;background-image:url('konstantineremeev-185.JPG');background-size:cover;background-position:center 40%}
+.venue-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(12,8,5,.88) 0%,rgba(12,8,5,.3) 50%,rgba(12,8,5,.55) 100%)}
+.venue-content{position:relative;width:100%;max-width:700px;margin:0 auto;padding:4rem 3rem;text-align:center}
+.venue-title-block .s-label{text-align:center;display:block}
+.venue-specs{display:none}
+.venue-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2.5rem,6vw,4.5rem);color:#F5F0E8;letter-spacing:.02em;line-height:1}
+.venue-title em{font-style:italic;color:var(--gold-light)}
+.venue-desc{font-size:1rem;color:rgba(209,196,178,.7);margin-top:1rem;font-style:italic;font-family:'Cormorant Garamond',serif}
+.venue-specs{list-style:none}
+.venue-specs li{display:flex;gap:1rem;align-items:baseline;padding:.6rem 0;border-bottom:1px solid rgba(185,150,90,.15);font-size:.8rem;color:rgba(209,196,178,.85);font-family:'Jost',sans-serif;font-weight:300}
+.venue-specs li:last-child{border-bottom:none}
+.venue-specs li::before{content:'—';color:var(--gold);flex-shrink:0}
+
+/* ── GALLERY ── */
+.gallery{background:var(--warm);padding:0 0 5rem}
+.gallery-grid{max-width:1200px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.gallery-item{position:relative;overflow:hidden}
+.gallery-item img{width:100%;height:520px;object-fit:cover;object-position:center top;display:block;transition:transform .6s ease}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-cap{padding:.9rem 0 0;font-size:.65rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);font-family:'Jost',sans-serif;font-weight:400}
+.gallery-cap-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:400;color:var(--dark2);margin-top:.2rem}
+
+/* ── ФЛОРИСТИКА ── */
+.florist{background:var(--cream)}
+.florist-body{max-width:1000px;margin:0 auto;padding:0 2rem 5rem}
+.florist-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.florist-col h3{font-size:.65rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;font-family:'Jost',sans-serif;font-weight:400}
+.florist-items{display:flex;flex-direction:column;gap:1.25rem}
+.florist-item{padding:1.25rem 1.5rem;border-left:1px solid var(--beige)}
+.florist-item-title{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--dark2);margin-bottom:.35rem}
+.florist-item-desc{font-size:.78rem;line-height:1.7;color:var(--soft)}
+
+/* ── ЗОНЫ ── */
+.zones{background:var(--warm);padding-bottom:5rem}
+.zones-tabs{display:flex;justify-content:center;gap:0;margin:0 auto 2.5rem;max-width:400px;border:1px solid var(--beige)}
+.zones-tab{flex:1;padding:.75rem 1rem;text-align:center;font-size:.62rem;letter-spacing:.35em;text-transform:uppercase;font-family:'Jost',sans-serif;font-weight:400;color:var(--soft);cursor:pointer;background:transparent;border:none;border-right:1px solid var(--beige);transition:all .2s}
+.zones-tab:last-child{border-right:none}
+.zones-tab.active{background:var(--gold);color:#fff}
+.zones-panel{display:none}
+.zones-panel.active{display:block}
+.zones-grid{max-width:960px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.zones-grid-2{grid-template-columns:repeat(2,1fr);max-width:640px}
+.zone-card{padding:1.75rem 1.5rem 2rem;border:1px solid var(--beige);background:#fff}
+.zone-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:2rem;color:var(--sand);line-height:1;margin-bottom:.75rem}
+.zone-name{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:400;color:var(--dark2);margin-bottom:.6rem}
+.zone-desc{font-size:.78rem;line-height:1.7;color:var(--soft)}
+
+/* ── ПРЕИМУЩЕСТВА ── */
+.pros{background:var(--cream);padding-bottom:5rem}
+.pros-grid{max-width:1000px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.pros-col h3{font-size:.65rem;letter-spacing:.4em;text-transform:uppercase;margin-bottom:1.5rem;font-family:'Jost',sans-serif;font-weight:400}
+.pros-col h3.gold{color:var(--gold)}
+.pros-col h3.soft{color:var(--soft)}
+.pros-list{list-style:none}
+.pros-list li{padding:.7rem 0;border-bottom:1px solid var(--beige);font-size:.82rem;line-height:1.65;color:var(--mid);display:flex;gap:.8rem;align-items:baseline}
+.pros-list li:last-child{border-bottom:none}
+.pros-list li .bullet{color:var(--gold);font-size:.7rem;flex-shrink:0;margin-top:.1rem}
+.nuance-list li .bullet{color:var(--soft)}
+.pros-name{font-family:'Cormorant Garamond',serif;font-size:.95rem;font-weight:400;color:var(--dark2);display:block;margin-bottom:.15rem}
+.pros-text{display:block;font-size:.78rem;color:var(--soft);line-height:1.55}
+
+/* ── СТУЛЬЯ ── */
+.chairs{background:var(--warm);padding-bottom:5rem}
+.chairs-grid{max-width:820px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.chair-card{padding:2rem 1.75rem;border:1px solid var(--beige);background:var(--cream);position:relative}
+.chair-badge{position:absolute;top:1.25rem;right:1.25rem;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;background:var(--gold);color:#fff;padding:.3rem .75rem;font-family:'Jost',sans-serif;font-weight:400}
+.chair-num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.6rem;color:var(--sand);margin-bottom:.5rem}
+.chair-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:400;color:var(--dark2);margin-bottom:.3rem}
+.chair-sub{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-bottom:1.25rem;font-family:'Jost',sans-serif}
+.chair-divider{height:1px;background:var(--beige);margin-bottom:1.25rem}
+.chair-list{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.chair-list li{font-size:.8rem;line-height:1.6;color:var(--mid);display:flex;gap:.6rem;align-items:baseline}
+.chair-list li::before{content:'—';color:var(--gold);flex-shrink:0;font-size:.7rem}
+.chair-note{margin-top:1.25rem;padding:.75rem 1rem;background:var(--warm);font-size:.76rem;color:var(--soft);line-height:1.6;border-left:2px solid var(--sand)}
+
+/* ── РЕКОМЕНДАЦИИ ── */
+.recs{background:var(--dark);padding-bottom:6rem}
+.recs .s-head{padding-top:5rem}
+.recs-grid{max-width:1000px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.recs-col h3{font-size:.62rem;letter-spacing:.4em;text-transform:uppercase;margin-bottom:1.5rem;font-family:'Jost',sans-serif;font-weight:400}
+.recs-col h3.rec{color:var(--gold)}
+.recs-col h3.avoid{color:rgba(156,143,126,.6)}
+.recs-list{list-style:none;display:flex;flex-direction:column;gap:0}
+.recs-list li{padding:.85rem 0;border-bottom:1px solid rgba(185,150,90,.1);display:flex;gap:.8rem;align-items:baseline}
+.recs-list li:last-child{border-bottom:none}
+.recs-bullet-rec{color:var(--gold);font-size:.8rem;flex-shrink:0}
+.recs-bullet-avoid{color:rgba(156,143,126,.5);font-size:.8rem;flex-shrink:0}
+.recs-item-title{font-family:'Cormorant Garamond',serif;font-size:.95rem;font-weight:400;color:#D8CEBE;display:block;margin-bottom:.2rem}
+.recs-item-text{font-size:.76rem;color:rgba(156,143,126,.75);line-height:1.55;display:block}
+
+/* ── CTA / FOOTER ── */
+.cta{background:var(--dark2);padding:6rem 2rem;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 50%,rgba(184,150,90,.06) 0%,transparent 70%)}
+.cta-gp{position:relative;font-size:.62rem;letter-spacing:.6em;text-transform:uppercase;color:var(--gold);margin-bottom:2rem;font-family:'Jost',sans-serif;font-weight:400}
+.cta-title{position:relative;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2rem,5vw,3.2rem);color:#F0EBE2;letter-spacing:.02em;margin-bottom:.5rem}
+.cta-title em{font-style:italic;color:var(--gold-light)}
+.cta-sub{position:relative;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:rgba(156,143,126,.8);margin-bottom:3rem}
+.cta-contacts{position:relative;display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-bottom:3.5rem}
+.cta-contact{text-decoration:none;display:flex;flex-direction:column;gap:.3rem;align-items:center}
+.cta-contact-label{font-size:.58rem;letter-spacing:.4em;text-transform:uppercase;color:rgba(156,143,126,.7);font-family:'Jost',sans-serif}
+.cta-contact-value{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--gold-light);letter-spacing:.02em}
+.cta-contact:hover .cta-contact-value{color:#fff}
+.cta-btn{position:relative;display:inline-block;text-decoration:none;font-family:'Jost',sans-serif;font-weight:400;font-size:.7rem;letter-spacing:.35em;text-transform:uppercase;color:var(--dark);background:var(--gold);padding:1.1rem 3rem;transition:background .25s ease}
+.cta-btn:hover{background:var(--gold-light)}
+.cta-rule{position:relative;display:flex;align-items:center;gap:1rem;max-width:300px;margin:3.5rem auto 0}
+.cta-rule::before,.cta-rule::after{content:'';flex:1;height:1px;background:rgba(184,150,90,.2)}
+.cta-names{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:rgba(184,150,90,.4);white-space:nowrap}
+
+/* ── SITE NAV ── */
+.site-nav{position:sticky;top:0;z-index:100;background:rgba(250,248,244,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--beige)}
+.site-nav-inner{max-width:960px;margin:0 auto;padding:0 2rem;height:52px;display:flex;align-items:center;justify-content:space-between}
+.site-nav-brand{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--gold);letter-spacing:.02em;text-decoration:none}
+.site-nav-links{display:flex;gap:2.5rem}
+.site-nav-link{text-decoration:none;font-family:'Jost',sans-serif;font-weight:300;font-size:.62rem;letter-spacing:.4em;text-transform:uppercase;color:var(--soft);transition:color .2s;padding-bottom:1px}
+.site-nav-link:hover{color:var(--gold)}
+.site-nav-link.active{color:#1C1917;border-bottom:1px solid var(--gold)}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  .brief-inner{grid-template-columns:repeat(2,1fr)}
+  .brief-item:nth-child(2){border-right:none}
+  .venue-content{padding:3rem 1.5rem}
+  .gallery-grid{grid-template-columns:1fr;gap:1rem}
+  .gallery-item img{height:360px}
+  .concept-pillars{grid-template-columns:repeat(2,1fr)}
+  .florist-grid,.pros-grid,.recs-grid,.chairs-grid{grid-template-columns:1fr;gap:2rem}
+  .zones-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .brief-inner{grid-template-columns:1fr}
+  .brief-item{border-right:none;border-bottom:1px solid var(--beige)}
+  .brief-item:last-child{border-bottom:none}
+  .pillar{grid-column:span 1}
+  .concept-pillars{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a class="site-nav-brand" href="index.html">Егор &amp; Алиса</a>
+    <div class="site-nav-links">
+      <a class="site-nav-link active" href="concept.html">Концепция</a>
+      <a class="site-nav-link" href="index.html">Тайминг свадьбы</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-vignette"></div>
+  <p class="hero-gp">Grand Premier · Санкт-Петербург</p>
+  <h1 class="hero-names">
+    <em>Егор</em>
+    <span class="hero-amp">&</span>
+    <em>Алиса</em>
+  </h1>
+  <div class="hero-meta">
+    <span class="hero-date">12 июля 2026 · Санкт-Петербург</span>
+    <span class="hero-venue">Особняк Половцева · Мраморный зал</span>
+  </div>
+  <div class="hero-divider"></div>
+  <a class="hero-scroll" href="#brief">Прокрутите вниз</a>
+</section>
+
+<!-- ═══════════ BRIEF ═══════════ -->
+<div class="brief" id="brief">
+  <div class="brief-inner">
+    <div class="brief-item fade-in">
+      <span class="brief-label">Молодожёны</span>
+      <span class="brief-value">Егор<br>& Алиса</span>
+    </div>
+    <div class="brief-item fade-in">
+      <span class="brief-label">Гости</span>
+      <span class="brief-value">60<br>человек</span>
+    </div>
+    <div class="brief-item fade-in">
+      <span class="brief-label">Формат</span>
+      <span class="brief-value">Церемония<br>и банкет</span>
+    </div>
+    <div class="brief-item fade-in">
+      <span class="brief-label">Стиль</span>
+      <span class="brief-value">Белая<br>классика</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ КОНЦЕПЦИЯ ═══════════ -->
+<section class="concept">
+  <div class="s-head fade-in">
+    <span class="s-label">Концепция оформления</span>
+    <h2 class="s-title"><em>Белая классика</em></h2>
+    <p class="s-sub">Дворцовая роскошь в белоснежном исполнении</p>
+    <div class="s-rule"><span>✦</span></div>
+  </div>
+
+  <div class="concept-body">
+    <p class="concept-text fade-in">
+      Белая Классика — это архитектурный диалог между роскошью барочного зала и чистотой
+      белого декора. Золотые своды становятся фоном, а не конкурентом — именно контраст
+      тёмного исторического интерьера и ослепительно белых флористических инсталляций
+      создаёт главный визуальный эффект.
+    </p>
+
+    <div class="concept-pillars fade-in">
+      <div class="pillar">
+        <div class="pillar-title">Площадка</div>
+        <div class="pillar-text">Архитектура Мраморного зала работает как готовый декор</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">Свет</div>
+        <div class="pillar-text">Сотни свечей и LED-прожекторы — зал дышит теплом</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">Объём</div>
+        <div class="pillar-text">Флористические композиции 150–180 см — масштаб, достойный зала</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-title">Монохром</div>
+        <div class="pillar-text">Единая белая палитра объединяет пространство в гармоничное целое</div>
+      </div>
+    </div>
+
+    <div class="palette fade-in">
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#F8F6F2;box-shadow:inset 0 0 0 1px #e0dbd4"></div>
+        <span class="swatch-name">Белый</span>
+        <span class="swatch-role">Все текстильные поверхности</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#F0EBE0"></div>
+        <span class="swatch-name">Слоновая кость</span>
+        <span class="swatch-role">Скатерти, чехлы на стулья</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#E8DFC8"></div>
+        <span class="swatch-name">Шампань</span>
+        <span class="swatch-role">Акцентные детали, лента</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#B8965A"></div>
+        <span class="swatch-name">Золото</span>
+        <span class="swatch-role">Ножки стульев, подсвечники, монограмма</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#EDF0F2;box-shadow:inset 0 0 0 1px #d8dde0"></div>
+        <span class="swatch-name">Хрусталь</span>
+        <span class="swatch-role">Посуда, бокалы, подвесные элементы</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-circle" style="background:#D8D4CD"></div>
+        <span class="swatch-name">Мрамор</span>
+        <span class="swatch-role">Стол президиума, подиум</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ПЛОЩАДКА ═══════════ -->
+<section class="venue">
+  <div class="venue-bg"></div>
+  <div class="venue-overlay"></div>
+  <div class="venue-content">
+    <div class="venue-title-block fade-in">
+      <span class="s-label" style="color:var(--gold)">Площадка</span>
+      <h2 class="venue-title">Мраморный<br><em>зал</em></h2>
+      <p class="venue-desc">Особняк Половцева</p>
+    </div>
+    <ul class="venue-specs fade-in">
+      <li>Парадный зал с лепными сводами и золочёными карнизами</li>
+      <li>Монументальные фрески и росписи стен</li>
+      <li>Полированный мраморный пол</li>
+      <li>Высота потолков — около 7 метров</li>
+      <li>Естественная перспектива вдоль центральной оси</li>
+      <li>Роскошные барочные панели и архитектурные детали</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════ ПРЕИМУЩЕСТВА & ОГРАНИЧЕНИЯ ═══════════ -->
+<section class="pros">
+  <div class="s-head fade-in">
+    <span class="s-label">Детали работы</span>
+    <h2 class="s-title">Преимущества <em>& нюансы</em></h2>
+    <div class="s-rule"><span>✦</span></div>
+  </div>
+  <div class="pros-grid">
+    <div class="fade-in">
+      <h3 class="gold">✦ Преимущества</h3>
+      <ul class="pros-list">
+        <li>
+          <span class="bullet">✦</span>
+          <span>
+            <span class="pros-name">Барочная архитектура</span>
+            <span class="pros-text">Золочёные карнизы, лепнина и живописные плафоны формируют выразительный архитектурный фон.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">✦</span>
+          <span>
+            <span class="pros-name">Высокие потолки</span>
+            <span class="pros-text">Высота зала около 7 метров открывает широкие возможности для вертикального декора. Высокие флористические композиции органично работают в пространстве, подчёркивая его масштаб и торжественность.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">✦</span>
+          <span>
+            <span class="pros-name">Центральная перспектива</span>
+            <span class="pros-text">Выраженная осевая композиция зала формирует эффектную перспективу, направляя взгляд гостей к зоне регистрации. Такая геометрия пространства создаёт сильный визуальный акцент и обеспечивает выразительные ракурсы для фото- и видеосъёмки.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">✦</span>
+          <span>
+            <span class="pros-name">Акустика</span>
+            <span class="pros-text">Архитектура зала создаёт выразительное звучание живой музыки и камерных ансамблей. Рояль и струнный квартет органично наполняют пространство, подчёркивая атмосферу церемонии.</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div class="fade-in">
+      <h3 class="soft">◇ Важные нюансы</h3>
+      <ul class="pros-list nuance-list">
+        <li>
+          <span class="bullet">◇</span>
+          <span>
+            <span class="pros-name">Особенности пространства и световое решение</span>
+            <span class="pros-text">Тёмные панели интерьера визуально поглощают белые элементы декора. Для сохранения контраста и объёма рекомендуется акцентная подсветка цветочных композиций и зоны регистрации.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">◇</span>
+          <span>
+            <span class="pros-name">Сложная акустика</span>
+            <span class="pros-text">Архитектурные особенности зала создают выраженную реверберацию. Для комфортного звучания рекомендуется профессиональная звуковая система.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">◇</span>
+          <span>
+            <span class="pros-name">Конкуренция декора</span>
+            <span class="pros-text">Выразительная архитектура зала требует соответствующего масштаба флористического оформления. Для сохранения визуального баланса рекомендуются крупные напольные композиции.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">◇</span>
+          <span>
+            <span class="pros-name">Освещение площадки</span>
+            <span class="pros-text">Штатное освещение зала формирует тёплый amber-оттенок интерьера. Для создания светлой белой атмосферы и корректной передачи цветовой палитры оформления рекомендуется использовать дополнительную LED-подсветку пространства.</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ СТУЛЬЯ ═══════════ -->
+<section class="chairs">
+  <div class="s-head fade-in">
+    <span class="s-label">Меблировка</span>
+    <h2 class="s-title">Выбор <em>стульев</em></h2>
+    <div class="s-rule"><span>✦</span></div>
+  </div>
+  <div class="chairs-grid">
+    <div class="chair-card fade-in">
+      <span class="chair-badge">✦ Рекомендуется</span>
+      <div class="chair-num">01</div>
+      <div class="chair-name">Стул Louis-XVI</div>
+      <div class="chair-sub">Белая обивка · Золотые ножки</div>
+      <div class="chair-divider"></div>
+      <ul class="chair-list">
+        <li>Классический дворцовый стиль, полностью соответствует интерьеру зала</li>
+        <li>Белая обивка стульев поддерживает общую светлую палитру оформления</li>
+        <li>Золотые ножки перекликаются с золотом карнизов и подсвечников</li>
+        <li>Ряды выглядят как продолжение архитектуры, а не как «мебель»</li>
+      </ul>
+    </div>
+    <div class="chair-card fade-in">
+      <div class="chair-num">02</div>
+      <div class="chair-name">Стулья в белых чехлах</div>
+      <div class="chair-sub">Светлый хлопок · Бант</div>
+      <div class="chair-divider"></div>
+      <ul class="chair-list">
+        <li>Традиционное решение для церемоний.</li>
+        <li>Позволяет сохранить единую светлую палитру оформления.</li>
+        <li>Может использоваться при ограничениях по мебели площадки.</li>
+      </ul>
+      <div class="chair-note">
+        Для данной концепции предпочтительны стулья с открытым силуэтом, позволяющие сохранить визуальную лёгкость пространства и подчеркнуть архитектуру зала.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ГАЛЕРЕЯ ═══════════ -->
+<section class="gallery">
+  <div class="s-head fade-in">
+    <span class="s-label">Детали оформления</span>
+    <h2 class="s-title">Визуальный <em>образ</em></h2>
+    <div class="s-rule"><span>✦</span></div>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item fade-in">
+      <img src="28FC4BFD-1A86-46F3-A3A2-2032EAC0D5A6.png" alt="Регистрация — зона церемонии">
+      <p class="gallery-cap">01 — Регистрация</p>
+      <p class="gallery-cap-title">Церемониальная зона</p>
+    </div>
+    <div class="gallery-item fade-in">
+      <img src="3C712BA8-C409-4320-BAC6-B2C71017C5BE.png" alt="Регистрация — бэкдроп Е&А">
+      <p class="gallery-cap">02 — Регистрация</p>
+      <p class="gallery-cap-title">Бэкдроп Е&nbsp;&amp;&nbsp;А</p>
+    </div>
+    <div class="gallery-item fade-in">
+      <img src="зал_романов.png" alt="Банкетный зал">
+      <p class="gallery-cap">03 — Банкет</p>
+      <p class="gallery-cap-title">Банкетный зал</p>
+    </div>
+    <div class="gallery-item fade-in">
+      <img src="стол молодых.png" alt="Стол молодых">
+      <p class="gallery-cap">04 — Банкет</p>
+      <p class="gallery-cap-title">Стол молодых</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ФЛОРИСТИКА & СВЕТ ═══════════ -->
+<section class="florist">
+  <div class="s-head fade-in">
+    <span class="s-label">Оформление</span>
+    <h2 class="s-title">Флористика <em>&</em> световое решение</h2>
+    <div class="s-rule"><span>✦</span></div>
+  </div>
+  <div class="florist-body">
+    <div class="florist-grid">
+      <div class="fade-in">
+        <h3 class="florist-col">Флористическое оформление</h3>
+        <div class="florist-items">
+          <div class="florist-item">
+            <div class="florist-item-title">Зона регистрации</div>
+            <p class="florist-item-desc">Зону регистрации акцентируют симметричные флористические композиции в высоких вазонах. Белые розы, орхидеи и дельфиниум формируют выразительный фон церемонии, подчёркивая архитектуру пространства. Композицию дополняют группы электрических свечей различной высоты, создающие мягкое свечение и дополнительную глубину оформления.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Оформление прохода</div>
+            <p class="florist-item-desc">Центральный проход оформляется серией стеклянных ваз с цветами и электрическими свечами. Ритм композиций сопровождает движение к зоне регистрации, сохраняя ощущение лёгкости и визуальной чистоты пространства.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Гостевые столы</div>
+            <p class="florist-item-desc">Высокие флористические композиции становятся главным декоративным акцентом банкетной части. Белая палитра поддерживается электрическими свечами и хрустальными элементами, создающими мягкое мерцание и уютную вечернюю атмосферу.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Фотозона</div>
+            <p class="florist-item-desc">Лаконичный белый фон с именами молодожёнов дополняется флористическими композициями и группами электрических свечей. Такое решение поддерживает общую стилистику проекта и создаёт выразительное пространство для памятных фотографий.</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-in">
+        <h3 class="florist-col">Световое оформление</h3>
+        <div class="florist-items">
+          <div class="florist-item">
+            <div class="florist-item-title">Акцентная подсветка</div>
+            <p class="florist-item-desc">Белая направленная LED-подсветка выделяет зону регистрации и подчёркивает объём флористических композиций. Свет усиливает контраст между историческим интерьером и белоснежным оформлением.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Подсветка столов</div>
+            <p class="florist-item-desc">Точечный свет акцентирует центральные композиции, хрусталь и сервировку, добавляя глубину и выразительность вечернему пространству.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Световая атмосфера</div>
+            <p class="florist-item-desc">Электрические свечи становятся важной частью концепции, формируя мягкие световые акценты в зоне регистрации, вдоль прохода, на гостевых столах и в фотозоне. Их тёплое свечение объединяет все зоны проекта в единую визуальную композицию.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Персонализация</div>
+            <p class="florist-item-desc">Монограмма молодожёнов может быть интегрирована в пространство с помощью световой проекции, оставаясь деликатным и элегантным элементом оформления.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Световой сценарий</div>
+            <p class="florist-item-desc">В момент церемонии основное освещение зала приглушается, а атмосфера строится на сочетании акцентной подсветки и мерцания электрических свечей, подчёркивая архитектуру пространства и ключевые зоны мероприятия.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ КЛЮЧЕВЫЕ ЗОНЫ ═══════════ -->
+<section class="zones">
+  <div class="s-head fade-in">
+    <span class="s-label">Планировка</span>
+    <h2 class="s-title">Ключевые <em>зоны</em></h2>
+    <div class="s-rule"><span>✦</span></div>
+  </div>
+
+  <div class="zones-tabs" id="zonesTabs">
+    <button class="zones-tab active" onclick="switchZone('ceremony')">Церемония</button>
+    <button class="zones-tab" onclick="switchZone('banquet')">Банкет</button>
+  </div>
+
+  <div class="zones-panel active" id="zone-ceremony">
+    <div class="zones-grid zones-grid-2">
+      <div class="zone-card fade-in">
+        <div class="zone-num">01</div>
+        <div class="zone-name">Зона регистрации</div>
+        <p class="zone-desc">Фокус церемонии. Обрамлена золотыми барочными панелями. Две белые урны-колонны, мраморный стол-президиум с каскадной гирляндой, 48+ свечей.</p>
+      </div>
+      <div class="zone-card fade-in">
+        <div class="zone-num">02</div>
+        <div class="zone-name">Проход (каре)</div>
+        <p class="zone-desc">Центральная ось 0,7–1 м. Белый глянцевый настил 80×600 см. По обеим сторонам — цилиндрические вазы со свечами и дельфиниумом через каждые 80 см.</p>
+      </div>
+      <div class="zone-card fade-in">
+        <div class="zone-num">03</div>
+        <div class="zone-name">Гостевые ряды</div>
+        <p class="zone-desc">Две секции по 30 мест. Стулья Louis-XVI с белой обивкой и золотыми ножками. Между рядами 40 см. Ряды по 6–8 мест.</p>
+      </div>
+      <div class="zone-card fade-in">
+        <div class="zone-num">04</div>
+        <div class="zone-name">Позиция рояля</div>
+        <p class="zone-desc">Левая алтарная ниша. Не конкурирует с декором. Используется как точка живой музыки — рояль или струнный квартет звучат органично в купольном пространстве.</p>
+      </div>
+    </div>
+	 <p style="text-align:center;font-size:.76rem;color:var(--soft);margin-top:1.5rem;font-style:italic;font-family:'Cormorant Garamond',serif">
+      В Мраморном зале необходима перестановка мебели — учитывается в тайминге дня.
+    </p>
+  </div>
+
+  <div class="zones-panel" id="zone-banquet">
+    <div class="zones-grid">
+      <div class="zone-card fade-in">
+        <div class="zone-num">01</div>
+        <div class="zone-name">Гостевые столы</div>
+        <p class="zone-desc">8 круглых столов ø180 см, по 7–8 гостей. Расстановка двумя рядами вдоль стен, центральный проход свободен. Между столами ≥100 см. Сервировка: белый фарфор, хрустальные бокалы, карточки меню с золотым тиснением.</p>
+      </div>
+      <div class="zone-card fade-in">
+        <div class="zone-num">02</div>
+        <div class="zone-name">Президиум</div>
+        <p class="zone-desc">Прямоугольный стол 300×80 см на 2 человека в алтарной зоне. Поверхность из искусственного мрамора. Каскадная гирлянда 280 см. Монограмма E&A над столом — зеркальная акриловая буква. 24+ цилиндрических свечи разных высот.</p>
+      </div>
+      <div class="zone-card fade-in">
+        <div class="zone-num">03</div>
+        <div class="zone-name">Фотозона</div>
+        <p class="zone-desc">Задняя часть зала у входа. Белый матовый фон 300×280 см с монограммой Е&amp;А. Backlit LED-панель, 2 урны с флористикой, свечи.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ РЕКОМЕНДАЦИИ ДИЗАЙНЕРА ═══════════ -->
+<section class="recs">
+  <div class="s-head fade-in">
+    <span class="s-label s-label-inv">Советы дизайнера</span>
+    <h2 class="s-title s-title-inv">Что усилит концепцию — <em>и чего избегать</em></h2>
+    <div class="s-rule s-rule-inv"><span>✦</span></div>
+  </div>
+  <div class="recs-grid">
+    <div class="fade-in">
+      <h3 class="rec">✦ Рекомендуется</h3>
+      <ul class="recs-list">
+        <li>
+          <span class="recs-bullet-rec">✦</span>
+          <span>
+            <span class="recs-item-title">Многоуровневый световой сценарий</span>
+            <span class="recs-item-text">Сочетание акцентной подсветки, электрических свечей и локальных световых акцентов позволяет сохранить глубину пространства и создать атмосферу камерной торжественности.</span>
+          </span>
+        </li>
+        <li>
+          <span class="recs-bullet-rec">✦</span>
+          <span>
+            <span class="recs-item-title">Монохромная белая палитра</span>
+            <span class="recs-item-text">Белая флористика, светлые фактуры и симметричные композиции сохраняют торжественность зала, не вступая в конкуренцию с золотом и живописью интерьера.</span>
+          </span>
+        </li>
+        <li>
+          <span class="recs-bullet-rec">✦</span>
+          <span>
+            <span class="recs-item-title">Хрусталь и отражающие поверхности</span>
+            <span class="recs-item-text">Хрусталь и зеркальные элементы усиливают световые акценты и добавляют пространству глубину без дополнительного декора.</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div class="fade-in">
+      <h3 class="avoid">✕ Следует избегать</h3>
+      <ul class="recs-list">
+        <li>
+          <span class="recs-bullet-avoid">✕</span>
+          <span>
+            <span class="recs-item-title">Цветная флористика</span>
+            <span class="recs-item-text">Яркие цветовые акценты нарушают монохромную концепцию и вступают в конкуренцию с золотом и живописью исторического интерьера.</span>
+          </span>
+        </li>
+        <li>
+          <span class="recs-bullet-avoid">✕</span>
+          <span>
+            <span class="recs-item-title">Избыточная флористика</span>
+            <span class="recs-item-text">Несмотря на масштаб зала, концепция строится на балансе архитектуры и декора. Чрезмерное количество цветочных элементов может нарушить визуальную чистоту пространства и снизить выразительность исторического интерьера.</span>
+          </span>
+        </li>
+        <li>
+          <span class="recs-bullet-avoid">✕</span>
+          <span>
+            <span class="recs-item-title">Штатный свет без коррекции</span>
+            <span class="recs-item-text">Штатное освещение зала формирует тёплый amber-оттенок интерьера. Без корректирующей LED-подсветки белая палитра оформления не читается так, как задумано.</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CTA / FOOTER ═══════════ -->
+<footer class="cta">
+  <p class="cta-gp fade-in">Grand Premier · с 2005 года</p>
+  <h2 class="cta-title fade-in">Готовы обсудить <em>детали</em>?</h2>
+  <div class="cta-rule fade-in">
+    <span class="cta-names">Егор & Алиса</span>
+  </div>
+</footer>
+
+<script>
+/* scroll animations */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach((el, i) => {
+  const siblings = el.parentElement.querySelectorAll('.fade-in');
+  const idx = Array.from(siblings).indexOf(el);
+  el.style.transitionDelay = (idx * 0.07) + 's';
+  observer.observe(el);
+});
+
+/* zone tabs */
+function switchZone(id) {
+  document.querySelectorAll('.zones-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.zones-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('zone-' + id).classList.add('active');
+  const tabs = document.querySelectorAll('.zones-tab');
+  tabs[id === 'ceremony' ? 0 : 1].classList.add('active');
+}
+</script>
+</body>
+</html>
