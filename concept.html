@@ -205,21 +205,6 @@ body{
 .chair-list li::before{content:'—';color:var(--gold);flex-shrink:0;font-size:.7rem}
 .chair-note{margin-top:1.25rem;padding:.75rem 1rem;background:var(--warm);font-size:.76rem;color:var(--soft);line-height:1.6;border-left:2px solid var(--sand)}
 
-/* ── РЕКОМЕНДАЦИИ ── */
-.recs{background:var(--dark);padding-bottom:6rem}
-.recs .s-head{padding-top:5rem}
-.recs-grid{max-width:1000px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-.recs-col h3{font-size:.62rem;letter-spacing:.4em;text-transform:uppercase;margin-bottom:1.5rem;font-family:'Jost',sans-serif;font-weight:400}
-.recs-col h3.rec{color:var(--gold)}
-.recs-col h3.avoid{color:rgba(156,143,126,.6)}
-.recs-list{list-style:none;display:flex;flex-direction:column;gap:0}
-.recs-list li{padding:.85rem 0;border-bottom:1px solid rgba(185,150,90,.1);display:flex;gap:.8rem;align-items:baseline}
-.recs-list li:last-child{border-bottom:none}
-.recs-bullet-rec{color:var(--gold);font-size:.8rem;flex-shrink:0}
-.recs-bullet-avoid{color:rgba(156,143,126,.5);font-size:.8rem;flex-shrink:0}
-.recs-item-title{font-family:'Cormorant Garamond',serif;font-size:.95rem;font-weight:400;color:#D8CEBE;display:block;margin-bottom:.2rem}
-.recs-item-text{font-size:.76rem;color:rgba(156,143,126,.75);line-height:1.55;display:block}
-
 /* ── CTA / FOOTER ── */
 .cta{background:var(--dark2);padding:6rem 2rem;text-align:center;position:relative;overflow:hidden}
 .cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 50%,rgba(184,150,90,.06) 0%,transparent 70%)}
@@ -295,7 +280,7 @@ body{
   </h1>
   <div class="hero-meta">
     <span class="hero-date">12 июля 2026 · Санкт-Петербург</span>
-    <span class="hero-venue">Особняк Половцева · Мраморный зал</span>
+    <span class="hero-venue">Особняк Половцева · Бронзовый зал</span>
   </div>
   <div class="hero-divider"></div>
   <a class="hero-scroll" href="#brief">Прокрутите вниз</a>
@@ -334,20 +319,20 @@ body{
 
   <div class="concept-body">
     <p class="concept-text fade-in">
-      Белая Классика — это архитектурный диалог между роскошью барочного зала и чистотой
-      белого декора. Золотые своды становятся фоном, а не конкурентом — именно контраст
-      тёмного исторического интерьера и ослепительно белых флористических инсталляций
-      создаёт главный визуальный эффект.
+      Белая классика — архитектурный диалог между тёмным историческим интерьером
+      и чистотой белого декора. Бронзовые своды и золочёные карнизы становятся фоном,
+      а не конкурентом оформления: именно этот контраст формирует главный визуальный
+      эффект всей концепции.
     </p>
 
     <div class="concept-pillars fade-in">
       <div class="pillar">
         <div class="pillar-title">Площадка</div>
-        <div class="pillar-text">Архитектура Мраморного зала работает как готовый декор</div>
+        <div class="pillar-text">Архитектура Бронзового зала работает как готовый декор</div>
       </div>
       <div class="pillar">
         <div class="pillar-title">Свет</div>
-        <div class="pillar-text">Сотни свечей и LED-прожекторы — зал дышит теплом</div>
+        <div class="pillar-text">Акцентная LED-подсветка и тёплые свечи — зал дышит глубиной</div>
       </div>
       <div class="pillar">
         <div class="pillar-title">Объём</div>
@@ -378,17 +363,12 @@ body{
       <div class="swatch">
         <div class="swatch-circle" style="background:#B8965A"></div>
         <span class="swatch-name">Золото</span>
-        <span class="swatch-role">Ножки стульев, подсвечники, монограмма</span>
+        <span class="swatch-role">Ножки стульев, подсвечники</span>
       </div>
       <div class="swatch">
         <div class="swatch-circle" style="background:#EDF0F2;box-shadow:inset 0 0 0 1px #d8dde0"></div>
         <span class="swatch-name">Хрусталь</span>
         <span class="swatch-role">Посуда, бокалы, подвесные элементы</span>
-      </div>
-      <div class="swatch">
-        <div class="swatch-circle" style="background:#D8D4CD"></div>
-        <span class="swatch-name">Мрамор</span>
-        <span class="swatch-role">Стол президиума, подиум</span>
       </div>
     </div>
   </div>
@@ -401,105 +381,57 @@ body{
   <div class="venue-content">
     <div class="venue-title-block fade-in">
       <span class="s-label" style="color:var(--gold)">Площадка</span>
-      <h2 class="venue-title">Мраморный<br><em>зал</em></h2>
+      <h2 class="venue-title">Бронзовый<br><em>зал</em></h2>
       <p class="venue-desc">Особняк Половцева</p>
     </div>
     <ul class="venue-specs fade-in">
-      <li>Парадный зал с лепными сводами и золочёными карнизами</li>
-      <li>Монументальные фрески и росписи стен</li>
-      <li>Полированный мраморный пол</li>
+      <li>Парадный зал с бронзовыми панелями и золочёными карнизами</li>
+      <li>Монументальные фрески и живописные плафоны</li>
+      <li>Полированный паркетный пол исторической укладки</li>
       <li>Высота потолков — около 7 метров</li>
-      <li>Естественная перспектива вдоль центральной оси</li>
-      <li>Роскошные барочные панели и архитектурные детали</li>
+      <li>Выраженная центральная ось — естественная перспектива церемонии</li>
+      <li>Архитектурные ниши и декоративные панели вдоль стен</li>
     </ul>
   </div>
 </section>
 
-<!-- ═══════════ ПРЕИМУЩЕСТВА & ОГРАНИЧЕНИЯ ═══════════ -->
-<section class="pros">
+<!-- ═══════════ ЦЕРЕМОНИЯ ═══════════ -->
+<section class="zones" id="ceremony-section">
   <div class="s-head fade-in">
-    <span class="s-label">Детали работы</span>
-    <h2 class="s-title">Преимущества <em>& нюансы</em></h2>
+    <span class="s-label">Сценарий мероприятия</span>
+    <h2 class="s-title"><em>Церемония</em></h2>
     <div class="s-rule"><span>✦</span></div>
   </div>
-  <div class="pros-grid">
-    <div class="fade-in">
-      <h3 class="gold">✦ Преимущества</h3>
-      <ul class="pros-list">
-        <li>
-          <span class="bullet">✦</span>
-          <span>
-            <span class="pros-name">Барочная архитектура</span>
-            <span class="pros-text">Золочёные карнизы, лепнина и живописные плафоны формируют выразительный архитектурный фон.</span>
-          </span>
-        </li>
-        <li>
-          <span class="bullet">✦</span>
-          <span>
-            <span class="pros-name">Высокие потолки</span>
-            <span class="pros-text">Высота зала около 7 метров открывает широкие возможности для вертикального декора. Высокие флористические композиции органично работают в пространстве, подчёркивая его масштаб и торжественность.</span>
-          </span>
-        </li>
-        <li>
-          <span class="bullet">✦</span>
-          <span>
-            <span class="pros-name">Центральная перспектива</span>
-            <span class="pros-text">Выраженная осевая композиция зала формирует эффектную перспективу, направляя взгляд гостей к зоне регистрации. Такая геометрия пространства создаёт сильный визуальный акцент и обеспечивает выразительные ракурсы для фото- и видеосъёмки.</span>
-          </span>
-        </li>
-        <li>
-          <span class="bullet">✦</span>
-          <span>
-            <span class="pros-name">Акустика</span>
-            <span class="pros-text">Архитектура зала создаёт выразительное звучание живой музыки и камерных ансамблей. Рояль и струнный квартет органично наполняют пространство, подчёркивая атмосферу церемонии.</span>
-          </span>
-        </li>
-      </ul>
+
+  <div class="zones-grid zones-grid-2" style="margin-bottom:3.5rem">
+    <div class="zone-card fade-in">
+      <div class="zone-num">01</div>
+      <div class="zone-name">Зона регистрации</div>
+      <p class="zone-desc">Фокус церемонии, обрамлённый золотыми барочными панелями. Два симметричных высоких вазона с белыми розами, орхидеями и дельфиниумом формируют выразительный архитектурный фон. Зона регистрации с каскадной флористической гирляндой располагается строго по центральной оси.</p>
     </div>
-    <div class="fade-in">
-      <h3 class="soft">◇ Важные нюансы</h3>
-      <ul class="pros-list nuance-list">
-        <li>
-          <span class="bullet">◇</span>
-          <span>
-            <span class="pros-name">Особенности пространства и световое решение</span>
-            <span class="pros-text">Тёмные панели интерьера визуально поглощают белые элементы декора. Для сохранения контраста и объёма рекомендуется акцентная подсветка цветочных композиций и зоны регистрации.</span>
-          </span>
-        </li>
-        <li>
-          <span class="bullet">◇</span>
-          <span>
-            <span class="pros-name">Сложная акустика</span>
-            <span class="pros-text">Архитектурные особенности зала создают выраженную реверберацию. Для комфортного звучания рекомендуется профессиональная звуковая система.</span>
-          </span>
-        </li>
-        <li>
-          <span class="bullet">◇</span>
-          <span>
-            <span class="pros-name">Конкуренция декора</span>
-            <span class="pros-text">Выразительная архитектура зала требует соответствующего масштаба флористического оформления. Для сохранения визуального баланса рекомендуются крупные напольные композиции.</span>
-          </span>
-        </li>
-        <li>
-          <span class="bullet">◇</span>
-          <span>
-            <span class="pros-name">Освещение площадки</span>
-            <span class="pros-text">Штатное освещение зала формирует тёплый amber-оттенок интерьера. Для создания светлой белой атмосферы и корректной передачи цветовой палитры оформления рекомендуется использовать дополнительную LED-подсветку пространства.</span>
-          </span>
-        </li>
-      </ul>
+    <div class="zone-card fade-in">
+      <div class="zone-num">02</div>
+      <div class="zone-name">Проход</div>
+      <p class="zone-desc">Центральный проход. Белый глянцевый настил.  По обеим сторонам — ритмичный ряд стеклянных цилиндрических ваз с белой флористикой и LED свечами. Ритм композиций сопровождает движение к зоне регистрации, сохраняя визуальную лёгкость пространства.</p>
+    </div>
+    <div class="zone-card fade-in">
+      <div class="zone-num">03</div>
+      <div class="zone-name">Гостевые ряды</div>
+      <p class="zone-desc">Две секции по 30 мест. Стулья Louis-XVI с белой обивкой и золотыми ножками расставляются рядами по 6–8 мест с интервалом 40 см. Золотые ножки перекликаются с карнизами. Ряды читаются как продолжение архитектуры, а не как расставленная мебель.</p>
+    </div>
+    <div class="zone-card fade-in">
+      <div class="zone-num">04</div>
+      <div class="zone-name">Музыкальное сопровождение</div>
+      <p class="zone-desc">Левая алтарная ниша. Рояль располагается здесь, не конкурируя с декором. Купольная акустика зала работает как естественный резонатор — живая музыка органично поддерживает атмосферу церемонии.</p>
     </div>
   </div>
-</section>
 
-<!-- ═══════════ СТУЛЬЯ ═══════════ -->
-<section class="chairs">
-  <div class="s-head fade-in">
+  <div class="s-head fade-in" style="padding-top:1.5rem">
     <span class="s-label">Меблировка</span>
     <h2 class="s-title">Выбор <em>стульев</em></h2>
     <div class="s-rule"><span>✦</span></div>
   </div>
-  <div class="chairs-grid">
+  <div class="chairs-grid" style="margin-bottom:4rem">
     <div class="chair-card fade-in">
       <span class="chair-badge">✦ Рекомендуется</span>
       <div class="chair-num">01</div>
@@ -507,24 +439,186 @@ body{
       <div class="chair-sub">Белая обивка · Золотые ножки</div>
       <div class="chair-divider"></div>
       <ul class="chair-list">
-        <li>Классический дворцовый стиль, полностью соответствует интерьеру зала</li>
-        <li>Белая обивка стульев поддерживает общую светлую палитру оформления</li>
-        <li>Золотые ножки перекликаются с золотом карнизов и подсвечников</li>
+        <li>Классический дворцовый стиль, соответствующий интерьеру зала</li>
+        <li>Белая обивка поддерживает светлую палитру оформления</li>
+        <li>Золотые ножки перекликаются с карнизами и подсвечниками</li>
         <li>Ряды выглядят как продолжение архитектуры, а не как «мебель»</li>
       </ul>
     </div>
     <div class="chair-card fade-in">
       <div class="chair-num">02</div>
-      <div class="chair-name">Стулья в белых чехлах</div>
-      <div class="chair-sub">Светлый хлопок · Бант</div>
+      <div class="chair-name">Стулья в золотистых чехлах</div>
+      <div class="chair-sub">Ткань  · чехол</div>
       <div class="chair-divider"></div>
       <ul class="chair-list">
-        <li>Традиционное решение для церемоний.</li>
-        <li>Позволяет сохранить единую светлую палитру оформления.</li>
-        <li>Может использоваться при ограничениях по мебели площадки.</li>
+        <li>Традиционное решение для церемоний</li>
+        <li>Сохраняет единую светлую палитру оформления</li>
+        <li>Применяется при ограничениях по мебели площадки</li>
       </ul>
       <div class="chair-note">
-        Для данной концепции предпочтительны стулья с открытым силуэтом, позволяющие сохранить визуальную лёгкость пространства и подчеркнуть архитектуру зала.
+        Для данной концепции предпочтительны стулья с открытым силуэтом — они сохраняют визуальную лёгкость пространства и не перекрывают архитектуру зала.
+      </div>
+    </div>
+  </div>
+
+  <div class="pros-grid fade-in">
+    <div>
+      <h3 class="pros-col gold">✦ Архитектурные преимущества</h3>
+      <ul class="pros-list">
+        <li>
+          <span class="bullet">✦</span>
+          <span>
+            <span class="pros-name">Центральная перспектива</span>
+            <span class="pros-text">Выраженная осевая композиция направляет взгляд гостей к зоне регистрации и обеспечивает выразительные ракурсы для съёмки.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">✦</span>
+          <span>
+            <span class="pros-name">Высота потолков</span>
+            <span class="pros-text">Семь метров открывают возможности для вертикального декора. Высокие напольные вазоны органично работают в пространстве, подчёркивая его масштаб и торжественность.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">✦</span>
+          <span>
+            <span class="pros-name">Акустика</span>
+            <span class="pros-text">Звуки рояля органично наполняет купольное пространство зала. Акустика Бронзового зала усиливает камерность церемонии.</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="pros-col soft">◇ Важные нюансы</h3>
+      <ul class="pros-list nuance-list">
+        <li>
+          <span class="bullet">◇</span>
+          <span>
+            <span class="pros-name">Световое решение</span>
+            <span class="pros-text">Тёмные панели поглощают белые элементы декора, а штатное освещение даёт тёплый amber-оттенок. Для корректной передачи белой палитры необходима акцентная LED-подсветка флористических композиций и зоны регистрации.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">◇</span>
+          <span>
+            <span class="pros-name">Масштаб флористики</span>
+            <span class="pros-text">Мелкие или редкие композиции теряются на фоне богатого исторического интерьера. Рекомендуются напольные вазоны высотой от 150 см — только такой масштаб соответствует пространству.</span>
+          </span>
+        </li>
+        <li>
+          <span class="bullet">◇</span>
+          <span>
+            <span class="pros-name">Исторические ограничения</span>
+            <span class="pros-text">Памятник архитектуры накладывает ограничения на крепёж и монтаж. Весь декор устанавливается без повреждения поверхностей — это учитывается при проектировании подвесных и настенных элементов.</span>
+          </span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ БАНКЕТ ═══════════ -->
+<section class="florist" id="banquet-section">
+  <div class="s-head fade-in">
+    <span class="s-label">Сценарий мероприятия</span>
+    <h2 class="s-title"><em>Банкет</em></h2>
+    <div class="s-rule"><span>✦</span></div>
+  </div>
+
+  <div class="zones-grid" style="margin-bottom:4rem">
+    <div class="zone-card fade-in">
+      <div class="zone-num">01</div>
+      <div class="zone-name">Стол молодожёнов</div>
+      <p class="zone-desc">Прямоугольный стол 300×80 см в алтарной зоне. Каскадная флористическая гирлянда длиной 280 см — главный декоративный акцент банкетной части. По бокам — декоративные напольные вазоны, уравновешивающие вертикаль оформления.</p>
+    </div>
+    <div class="zone-card fade-in">
+      <div class="zone-num">02</div>
+      <div class="zone-name">Гостевые столы</div>
+      <p class="zone-desc">8 круглых столов ø180 см, по 7–8 гостей. Расстановка двумя рядами вдоль стен, центральный проход свободен. Между столами ≥100 см. Сервировка: белый фарфор, хрустальные бокалы, карточки меню с золотым тиснением.</p>
+    </div>
+    <div class="zone-card fade-in">
+      <div class="zone-num">03</div>
+      <div class="zone-name">Фотозона</div>
+      <p class="zone-desc">Белый матовый фон 300×280 см, фланкированный декоративными напольными вазонами с флористикой. Решение вписывается в архитектурный контекст и сохраняет стилистику проекта.</p>
+    </div>
+  </div>
+
+  <div class="florist-body">
+    <div class="florist-grid fade-in">
+      <div>
+        <h3 class="florist-col">Флористическое оформление</h3>
+        <div class="florist-items">
+          <div class="florist-item">
+            <div class="florist-item-title">Стол молодожёнов</div>
+            <p class="florist-item-desc">Каскадная гирлянда из белых роз, орхидей и зелени длиной 280 см создаёт горизонтальную ось оформления. Высокие декоративные вазоны по бокам удерживают вертикаль и соответствуют масштабу зала.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Гостевые столы</div>
+            <p class="florist-item-desc">Центральные флористические инсталляции высотой 150–180 см из белой флористики. Хрустальные вазы и отражающие элементы на уровне стола дополняют вертикальные акценты, формируя многоуровневое восприятие пространства.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Архитектурная ниша</div>
+            <p class="florist-item-desc">Два симметричных напольных вазона, оформлявших церемонию, сохраняют позицию в банкетной части. Они обрамляют стол молодожёнов, обеспечивая визуальную связность пространства между двумя частями события.</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 class="florist-col">Световое оформление</h3>
+        <div class="florist-items">
+          <div class="florist-item">
+            <div class="florist-item-title">Подсветка столов</div>
+            <p class="florist-item-desc">Точечный свет акцентирует флористику, хрусталь и сервировку, добавляя пространству глубину и выразительность вечернего освещения без перегрузки интерьера.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Свечи</div>
+            <p class="florist-item-desc">Электрические свечи разной высоты равномерно распределены по всем зонам банкета. Тёплое мерцание создаёт камерную атмосферу и объединяет пространство в единую световую среду, не конкурируя с акцентной подсветкой.</p>
+          </div>
+          <div class="florist-item">
+            <div class="florist-item-title">Световой сценарий</div>
+            <p class="florist-item-desc">С началом банкета основное освещение зала приглушается. Атмосфера строится на сочетании акцентной LED-подсветки и тёплого свечения — без цветных фильтров и спецэффектов, в строгом соответствии с монохромной визуальной концепцией.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pros-grid fade-in" style="padding-top:3rem">
+      <div>
+        <h3 style="font-size:.65rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem;font-family:'Jost',sans-serif;font-weight:400">✦ Что усиливает концепцию</h3>
+        <ul class="pros-list">
+          <li>
+            <span class="bullet">✦</span>
+            <span>
+              <span class="pros-name">Монохромная палитра</span>
+              <span class="pros-text">Белая флористика, светлые фактуры и симметричные композиции сохраняют торжественность зала, не вступая в конкуренцию с золотом и живописью интерьера.</span>
+            </span>
+          </li>
+          <li>
+            <span class="bullet">✦</span>
+            <span>
+              <span class="pros-name">Хрусталь и отражающие поверхности</span>
+              <span class="pros-text">Хрустальные элементы умножают световые акценты и добавляют пространству глубину без дополнительного декора.</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:.65rem;letter-spacing:.4em;text-transform:uppercase;color:var(--soft);margin-bottom:1.5rem;font-family:'Jost',sans-serif;font-weight:400">✕ Следует избегать</h3>
+        <ul class="pros-list nuance-list">
+          <li>
+            <span class="bullet">◇</span>
+            <span>
+              <span class="pros-name">Цветная флористика</span>
+              <span class="pros-text">Яркие акценты нарушают монохромную концепцию и вступают в визуальную конкуренцию с золотом и живописью исторического интерьера.</span>
+            </span>
+          </li>
+          <li>
+            <span class="bullet">◇</span>
+            <span>
+              <span class="pros-name">Штатный свет без коррекции</span>
+              <span class="pros-text">Без дополнительной LED-подсветки белая палитра оформления не читается так, как задумано.</span>
+            </span>
+          </li>
+        </ul>
       </div>
     </div>
   </div>
@@ -533,214 +627,30 @@ body{
 <!-- ═══════════ ГАЛЕРЕЯ ═══════════ -->
 <section class="gallery">
   <div class="s-head fade-in">
-    <span class="s-label">Детали оформления</span>
+    <span class="s-label">Визуальные референсы</span>
     <h2 class="s-title">Визуальный <em>образ</em></h2>
     <div class="s-rule"><span>✦</span></div>
   </div>
   <div class="gallery-grid">
     <div class="gallery-item fade-in">
-      <img src="28FC4BFD-1A86-46F3-A3A2-2032EAC0D5A6.png" alt="Регистрация — зона церемонии">
-      <p class="gallery-cap">01 — Регистрация</p>
-      <p class="gallery-cap-title">Церемониальная зона</p>
+      <img src="28FC4BFD-1A86-46F3-A3A2-2032EAC0D5A6.png" alt="Церемония — зона регистрации">
+      <p class="gallery-cap">01 — Церемония</p>
+      <p class="gallery-cap-title">Зона регистрации</p>
     </div>
     <div class="gallery-item fade-in">
-      <img src="3C712BA8-C409-4320-BAC6-B2C71017C5BE.png" alt="Регистрация — бэкдроп Е&А">
-      <p class="gallery-cap">02 — Регистрация</p>
-      <p class="gallery-cap-title">Бэкдроп Е&nbsp;&amp;&nbsp;А</p>
+      <img src="3C712BA8-C409-4320-BAC6-B2C71017C5BE.png" alt="Церемония — флористический бэкдроп">
+      <p class="gallery-cap">02 — Церемония</p>
+      <p class="gallery-cap-title">Флористический бэкдроп</p>
     </div>
     <div class="gallery-item fade-in">
-      <img src="зал_романов.png" alt="Банкетный зал">
+      <img src="зал_романов.png" alt="Банкет — общий вид зала">
       <p class="gallery-cap">03 — Банкет</p>
       <p class="gallery-cap-title">Банкетный зал</p>
     </div>
     <div class="gallery-item fade-in">
-      <img src="стол молодых.png" alt="Стол молодых">
+      <img src="стол молодых.png" alt="Банкет — стол молодожёнов">
       <p class="gallery-cap">04 — Банкет</p>
-      <p class="gallery-cap-title">Стол молодых</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ ФЛОРИСТИКА & СВЕТ ═══════════ -->
-<section class="florist">
-  <div class="s-head fade-in">
-    <span class="s-label">Оформление</span>
-    <h2 class="s-title">Флористика <em>&</em> световое решение</h2>
-    <div class="s-rule"><span>✦</span></div>
-  </div>
-  <div class="florist-body">
-    <div class="florist-grid">
-      <div class="fade-in">
-        <h3 class="florist-col">Флористическое оформление</h3>
-        <div class="florist-items">
-          <div class="florist-item">
-            <div class="florist-item-title">Зона регистрации</div>
-            <p class="florist-item-desc">Зону регистрации акцентируют симметричные флористические композиции в высоких вазонах. Белые розы, орхидеи и дельфиниум формируют выразительный фон церемонии, подчёркивая архитектуру пространства. Композицию дополняют группы электрических свечей различной высоты, создающие мягкое свечение и дополнительную глубину оформления.</p>
-          </div>
-          <div class="florist-item">
-            <div class="florist-item-title">Оформление прохода</div>
-            <p class="florist-item-desc">Центральный проход оформляется серией стеклянных ваз с цветами и электрическими свечами. Ритм композиций сопровождает движение к зоне регистрации, сохраняя ощущение лёгкости и визуальной чистоты пространства.</p>
-          </div>
-          <div class="florist-item">
-            <div class="florist-item-title">Гостевые столы</div>
-            <p class="florist-item-desc">Высокие флористические композиции становятся главным декоративным акцентом банкетной части. Белая палитра поддерживается электрическими свечами и хрустальными элементами, создающими мягкое мерцание и уютную вечернюю атмосферу.</p>
-          </div>
-          <div class="florist-item">
-            <div class="florist-item-title">Фотозона</div>
-            <p class="florist-item-desc">Лаконичный белый фон с именами молодожёнов дополняется флористическими композициями и группами электрических свечей. Такое решение поддерживает общую стилистику проекта и создаёт выразительное пространство для памятных фотографий.</p>
-          </div>
-        </div>
-      </div>
-      <div class="fade-in">
-        <h3 class="florist-col">Световое оформление</h3>
-        <div class="florist-items">
-          <div class="florist-item">
-            <div class="florist-item-title">Акцентная подсветка</div>
-            <p class="florist-item-desc">Белая направленная LED-подсветка выделяет зону регистрации и подчёркивает объём флористических композиций. Свет усиливает контраст между историческим интерьером и белоснежным оформлением.</p>
-          </div>
-          <div class="florist-item">
-            <div class="florist-item-title">Подсветка столов</div>
-            <p class="florist-item-desc">Точечный свет акцентирует центральные композиции, хрусталь и сервировку, добавляя глубину и выразительность вечернему пространству.</p>
-          </div>
-          <div class="florist-item">
-            <div class="florist-item-title">Световая атмосфера</div>
-            <p class="florist-item-desc">Электрические свечи становятся важной частью концепции, формируя мягкие световые акценты в зоне регистрации, вдоль прохода, на гостевых столах и в фотозоне. Их тёплое свечение объединяет все зоны проекта в единую визуальную композицию.</p>
-          </div>
-          <div class="florist-item">
-            <div class="florist-item-title">Персонализация</div>
-            <p class="florist-item-desc">Монограмма молодожёнов может быть интегрирована в пространство с помощью световой проекции, оставаясь деликатным и элегантным элементом оформления.</p>
-          </div>
-          <div class="florist-item">
-            <div class="florist-item-title">Световой сценарий</div>
-            <p class="florist-item-desc">В момент церемонии основное освещение зала приглушается, а атмосфера строится на сочетании акцентной подсветки и мерцания электрических свечей, подчёркивая архитектуру пространства и ключевые зоны мероприятия.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ КЛЮЧЕВЫЕ ЗОНЫ ═══════════ -->
-<section class="zones">
-  <div class="s-head fade-in">
-    <span class="s-label">Планировка</span>
-    <h2 class="s-title">Ключевые <em>зоны</em></h2>
-    <div class="s-rule"><span>✦</span></div>
-  </div>
-
-  <div class="zones-tabs" id="zonesTabs">
-    <button class="zones-tab active" onclick="switchZone('ceremony')">Церемония</button>
-    <button class="zones-tab" onclick="switchZone('banquet')">Банкет</button>
-  </div>
-
-  <div class="zones-panel active" id="zone-ceremony">
-    <div class="zones-grid zones-grid-2">
-      <div class="zone-card fade-in">
-        <div class="zone-num">01</div>
-        <div class="zone-name">Зона регистрации</div>
-        <p class="zone-desc">Фокус церемонии. Обрамлена золотыми барочными панелями. Две белые урны-колонны, мраморный стол-президиум с каскадной гирляндой, 48+ свечей.</p>
-      </div>
-      <div class="zone-card fade-in">
-        <div class="zone-num">02</div>
-        <div class="zone-name">Проход (каре)</div>
-        <p class="zone-desc">Центральная ось 0,7–1 м. Белый глянцевый настил 80×600 см. По обеим сторонам — цилиндрические вазы со свечами и дельфиниумом через каждые 80 см.</p>
-      </div>
-      <div class="zone-card fade-in">
-        <div class="zone-num">03</div>
-        <div class="zone-name">Гостевые ряды</div>
-        <p class="zone-desc">Две секции по 30 мест. Стулья Louis-XVI с белой обивкой и золотыми ножками. Между рядами 40 см. Ряды по 6–8 мест.</p>
-      </div>
-      <div class="zone-card fade-in">
-        <div class="zone-num">04</div>
-        <div class="zone-name">Позиция рояля</div>
-        <p class="zone-desc">Левая алтарная ниша. Не конкурирует с декором. Используется как точка живой музыки — рояль или струнный квартет звучат органично в купольном пространстве.</p>
-      </div>
-    </div>
-	 <p style="text-align:center;font-size:.76rem;color:var(--soft);margin-top:1.5rem;font-style:italic;font-family:'Cormorant Garamond',serif">
-      В Мраморном зале необходима перестановка мебели — учитывается в тайминге дня.
-    </p>
-  </div>
-
-  <div class="zones-panel" id="zone-banquet">
-    <div class="zones-grid">
-      <div class="zone-card fade-in">
-        <div class="zone-num">01</div>
-        <div class="zone-name">Гостевые столы</div>
-        <p class="zone-desc">8 круглых столов ø180 см, по 7–8 гостей. Расстановка двумя рядами вдоль стен, центральный проход свободен. Между столами ≥100 см. Сервировка: белый фарфор, хрустальные бокалы, карточки меню с золотым тиснением.</p>
-      </div>
-      <div class="zone-card fade-in">
-        <div class="zone-num">02</div>
-        <div class="zone-name">Президиум</div>
-        <p class="zone-desc">Прямоугольный стол 300×80 см на 2 человека в алтарной зоне. Поверхность из искусственного мрамора. Каскадная гирлянда 280 см. Монограмма E&A над столом — зеркальная акриловая буква. 24+ цилиндрических свечи разных высот.</p>
-      </div>
-      <div class="zone-card fade-in">
-        <div class="zone-num">03</div>
-        <div class="zone-name">Фотозона</div>
-        <p class="zone-desc">Задняя часть зала у входа. Белый матовый фон 300×280 см с монограммой Е&amp;А. Backlit LED-панель, 2 урны с флористикой, свечи.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ РЕКОМЕНДАЦИИ ДИЗАЙНЕРА ═══════════ -->
-<section class="recs">
-  <div class="s-head fade-in">
-    <span class="s-label s-label-inv">Советы дизайнера</span>
-    <h2 class="s-title s-title-inv">Что усилит концепцию — <em>и чего избегать</em></h2>
-    <div class="s-rule s-rule-inv"><span>✦</span></div>
-  </div>
-  <div class="recs-grid">
-    <div class="fade-in">
-      <h3 class="rec">✦ Рекомендуется</h3>
-      <ul class="recs-list">
-        <li>
-          <span class="recs-bullet-rec">✦</span>
-          <span>
-            <span class="recs-item-title">Многоуровневый световой сценарий</span>
-            <span class="recs-item-text">Сочетание акцентной подсветки, электрических свечей и локальных световых акцентов позволяет сохранить глубину пространства и создать атмосферу камерной торжественности.</span>
-          </span>
-        </li>
-        <li>
-          <span class="recs-bullet-rec">✦</span>
-          <span>
-            <span class="recs-item-title">Монохромная белая палитра</span>
-            <span class="recs-item-text">Белая флористика, светлые фактуры и симметричные композиции сохраняют торжественность зала, не вступая в конкуренцию с золотом и живописью интерьера.</span>
-          </span>
-        </li>
-        <li>
-          <span class="recs-bullet-rec">✦</span>
-          <span>
-            <span class="recs-item-title">Хрусталь и отражающие поверхности</span>
-            <span class="recs-item-text">Хрусталь и зеркальные элементы усиливают световые акценты и добавляют пространству глубину без дополнительного декора.</span>
-          </span>
-        </li>
-      </ul>
-    </div>
-    <div class="fade-in">
-      <h3 class="avoid">✕ Следует избегать</h3>
-      <ul class="recs-list">
-        <li>
-          <span class="recs-bullet-avoid">✕</span>
-          <span>
-            <span class="recs-item-title">Цветная флористика</span>
-            <span class="recs-item-text">Яркие цветовые акценты нарушают монохромную концепцию и вступают в конкуренцию с золотом и живописью исторического интерьера.</span>
-          </span>
-        </li>
-        <li>
-          <span class="recs-bullet-avoid">✕</span>
-          <span>
-            <span class="recs-item-title">Избыточная флористика</span>
-            <span class="recs-item-text">Несмотря на масштаб зала, концепция строится на балансе архитектуры и декора. Чрезмерное количество цветочных элементов может нарушить визуальную чистоту пространства и снизить выразительность исторического интерьера.</span>
-          </span>
-        </li>
-        <li>
-          <span class="recs-bullet-avoid">✕</span>
-          <span>
-            <span class="recs-item-title">Штатный свет без коррекции</span>
-            <span class="recs-item-text">Штатное освещение зала формирует тёплый amber-оттенок интерьера. Без корректирующей LED-подсветки белая палитра оформления не читается так, как задумано.</span>
-          </span>
-        </li>
-      </ul>
+      <p class="gallery-cap-title">Стол молодожёнов</p>
     </div>
   </div>
 </section>
@@ -748,7 +658,7 @@ body{
 <!-- ═══════════ CTA / FOOTER ═══════════ -->
 <footer class="cta">
   <p class="cta-gp fade-in">Grand Premier · с 2005 года</p>
-  <h2 class="cta-title fade-in">Готовы обсудить <em>детали</em>?</h2>
+  <h2 class="cta-title fade-in">12 июля <em>2026</em></h2>
   <div class="cta-rule fade-in">
     <span class="cta-names">Егор & Алиса</span>
   </div>
@@ -767,15 +677,6 @@ document.querySelectorAll('.fade-in').forEach((el, i) => {
   el.style.transitionDelay = (idx * 0.07) + 's';
   observer.observe(el);
 });
-
-/* zone tabs */
-function switchZone(id) {
-  document.querySelectorAll('.zones-tab').forEach(t => t.classList.remove('active'));
-  document.querySelectorAll('.zones-panel').forEach(p => p.classList.remove('active'));
-  document.getElementById('zone-' + id).classList.add('active');
-  const tabs = document.querySelectorAll('.zones-tab');
-  tabs[id === 'ceremony' ? 0 : 1].classList.add('active');
-}
 </script>
 </body>
 </html>
